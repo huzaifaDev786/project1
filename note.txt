@@ -1,0 +1,26 @@
+git init   //git init  .git locally manage
+//git add README.md  
+git add filename.extension  //one add
+git add . // all add github
+
+//
+git config --global user.name "My Name"
+
+git config --global user.email "myemail@example.com"
+
+git commit -m "first commit"   //message
+git branch -M main    //create
+git remote add origin https://github.com/huzaifaDev786/project2.git
+git push -u origin main  //same branch
+
+
+
+//repo update
+
+git add filename
+git commit -m "message"
+git branch   //check current
+git push   //code push
+
+
+git checkout branchname  //for switching branch
